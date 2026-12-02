@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacron.px20" format="2">
+  <advance width="768"/>
+  <outline>
+    <contour>
+      <point x="512" y="1152" type="line"/>
+      <point x="128" y="1152" type="line"/>
+      <point x="128" y="1024" type="line"/>
+      <point x="512" y="1024" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="0" type="line"/>
+      <point x="576" y="0" type="line"/>
+      <point x="576" y="64" type="line"/>
+      <point x="640" y="64" type="line"/>
+      <point x="640" y="896" type="line"/>
+      <point x="512" y="896" type="line"/>
+      <point x="512" y="192" type="line"/>
+      <point x="448" y="192" type="line"/>
+      <point x="448" y="128" type="line"/>
+      <point x="192" y="128" type="line"/>
+      <point x="192" y="192" type="line"/>
+      <point x="128" y="192" type="line"/>
+      <point x="128" y="896" type="line"/>
+      <point x="0" y="896" type="line"/>
+      <point x="0" y="128" type="line"/>
+      <point x="64" y="128" type="line"/>
+      <point x="64" y="64" type="line"/>
+      <point x="128" y="64" type="line"/>
+    </contour>
+  </outline>
+</glyph>
